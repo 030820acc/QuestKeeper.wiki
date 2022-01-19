@@ -1,7 +1,7 @@
 ## Character storage
 As a user I want the ability to create and store several different characters so I can have all my sheets in one place.
 
-## Character creation
+## Characters
 As a user I want the ability to create my character and have full control over each of the details of their creation and the ability to edit them as they level up or delete them when I no longer need them.
 
 ## Items and weapons
