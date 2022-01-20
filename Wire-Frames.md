@@ -8,7 +8,7 @@ This page is a more specific breakdown of the items and weapons and armor a char
 
 ## Spells page
 On this page users will have a more detailed list of the spells their character has at their disposal. This is where they will be able to add new spells to their book or remove ones they no longer need.
-![Spells](https://github.com/030820acc/QuestKeeper/blob/main/SPELLS_WIREFRAME.png)
+![Spells](https://github.com/030820acc/QuestKeeper/blob/main/react-app/public/SPELLS_WIREFRAME.png)
 
 ## Character select
 This page is where users can access their characters they have made and make new ones as well as deleting characters more easily especially if they want to remove more than one.
