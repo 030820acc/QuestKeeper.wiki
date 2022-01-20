@@ -12,4 +12,4 @@ On this page users will have a more detailed list of the spells their character 
 
 ## Character select
 This page is where users can access their characters they have made and make new ones as well as deleting characters more easily especially if they want to remove more than one.
-![Character select](https://github.com/030820acc/QuestKeeper/blob/main/charcter_select_screen.png)
+![Character select](https://github.com/030820acc/QuestKeeper/blob/main/react-app/public/charcter_select_screen.png)
