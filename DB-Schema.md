@@ -1,4 +1,4 @@
-![DB schema](https://github.com/030820acc/QuestKeeper/blob/main/dbschema.png)
+![DB schema](https://github.com/030820acc/QuestKeeper/blob/main/react-app/public/dbschema.png)
 
 ## Characters
 This table stores information about and individual character on each line including basic stats and traits. 
